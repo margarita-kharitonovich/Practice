@@ -1,0 +1,62 @@
+﻿<Window x:Class="Задание_3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Поиск файлов"
+        Height="500"
+        Width="800">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Имя файла:" VerticalAlignment="Center"/>
+            <TextBox x:Name="tbFileName"
+                     Width="250"
+                     Margin="5,0"/>
+            <Button Content="Найти"
+                    Width="120"
+                    Click="Find_Click"/>
+        </StackPanel>
+
+        <TextBlock x:Name="tbPath"
+                   Grid.Row="1"
+                   Margin="0,10"
+                   TextWrapping="Wrap"
+                   FontWeight="Bold"/>
+
+        <RichTextBox x:Name="rtbContent"
+                     Grid.Row="2"
+                     Margin="0,10"/>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="3">
+            <Button
+                 Width="150"
+                 Height="35"
+                 HorizontalAlignment="Left"
+                 Content="Сжать файл"
+                 Click="Compress_Click"
+                 Margin="5,0"/>
+            <Button
+                Width="150"
+                Height="35"
+                HorizontalAlignment="Left"
+                Content="Создать 100 директорий"
+                Click="CreateFolders"
+                Margin="5,0" />
+            <Button
+                Width="150"
+                Height="35"
+                HorizontalAlignment="Left"
+                Content="Удалить 100 директорий"
+                Click="DeleteFolders"
+                Margin="5,0" />
+        </StackPanel>
+    </Grid>
+
+</Window>
