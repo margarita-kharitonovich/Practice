@@ -43,21 +43,21 @@ namespace Задание_10
 
         protected abstract void sendNotification();
 
-        protected bool needPreparation()
+        protected virtual bool needPreparation()
         {
             return false;
         }
 
-        protected void prepareOrder()
+        protected virtual void prepareOrder()
         {
         }
 
-        protected bool needWarranty()
+        protected virtual bool needWarranty()
         {
             return false;
         }
 
-        protected void warrantyService()
+        protected virtual void warrantyService()
         {
         }
     }

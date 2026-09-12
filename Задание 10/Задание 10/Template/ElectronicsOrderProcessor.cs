@@ -8,12 +8,12 @@ namespace Задание_10
 {
     public class ElectronicsOrderProcessor : OrderProcessor
     {
-        protected bool needWarranty()
+        protected override bool needWarranty()
         {
             return true;
         }
 
-        protected void warrantyService()
+        protected override void warrantyService()
         {
             Console.WriteLine("Оформление гарантии.");
         }

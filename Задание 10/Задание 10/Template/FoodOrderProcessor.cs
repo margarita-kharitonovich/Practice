@@ -8,12 +8,12 @@ namespace Задание_10
 {
     public class FoodOrderProcessor : OrderProcessor
     {
-        protected bool needPreparation()
+        protected override bool needPreparation()
         {
             return true;
         }
 
-        protected void prepareOrder()
+        protected override void prepareOrder()
         {
             Console.WriteLine("Приготовление еды.");
         }

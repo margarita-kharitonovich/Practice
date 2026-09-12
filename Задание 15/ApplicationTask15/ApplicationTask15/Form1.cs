@@ -24,19 +24,19 @@ namespace ApplicationTask15
 
         private void Timer1_Tick(object sender, EventArgs e)
         {
-            textBox1.AppendText("Данные получены" + Environment.NewLine);
+            textBox1.AppendText("Данные получены " + Environment.NewLine);
         }
 
         private async void btnConnect_Click(object sender, EventArgs e)
         {
-            textBox1.AppendText("Подключение..." + Environment.NewLine);
+            textBox1.AppendText("Подключение... " + Environment.NewLine);
 
             Random rnd = new Random();
             int delay = rnd.Next(3000, 5000);
 
             await Task.Delay(delay);
 
-            textBox1.AppendText("Подключен к базе данных" + Environment.NewLine);
+            textBox1.AppendText("Подключен к базе данных " + Environment.NewLine);
 
             timer1.Start();
         }
@@ -45,11 +45,11 @@ namespace ApplicationTask15
         {
             timer1.Stop();
 
-            textBox1.AppendText("Отключение..." + Environment.NewLine);
+            textBox1.AppendText("Отключение... " + Environment.NewLine);
 
             await Task.Delay(2000);
 
-            textBox1.AppendText("Отключено от базы данных" + Environment.NewLine);
+            textBox1.AppendText("Отключено от базы данных " + Environment.NewLine);
         }
     }
 }

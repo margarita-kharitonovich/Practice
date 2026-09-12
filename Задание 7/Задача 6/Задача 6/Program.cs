@@ -35,7 +35,7 @@ namespace ConsoleApp
 
             string choice = Console.ReadLine();
 
-            string path = @"D:\Университет\3 курс\Практика\Задание 7\Задача 6\Задача 6\bin\Debug\TemperatureLib.dll";
+            string path = @"D:\Университет\3 курс\Practice\Задание 7\Задача 6\Задача 6\bin\Debug\TemperatureLib.dll";
 
             try
             {

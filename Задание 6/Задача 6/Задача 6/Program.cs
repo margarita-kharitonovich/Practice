@@ -33,7 +33,7 @@ namespace ConsoleApp
             //Console.Write("Введите путь к DLL: ");
             //string path = Console.ReadLine();
 
-            string path = @"D:\Университет\3 курс\Практика\Задание 6\Задача 6\Задача 6\bin\Debug\TemperatureLib.dll";
+            string path = @"D:\Университет\3 курс\Practice\Задание 6\Задача 6\Задача 6\bin\Debug\TemperatureLib.dll";
 
             try
             {

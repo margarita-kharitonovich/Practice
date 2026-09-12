@@ -66,39 +66,39 @@ namespace SafeAssemblyRunner
             }
         }
 
-        //private PermissionSet CreatePermissionSetForMode(int mode)
-        //{
-        //    var ps = new PermissionSet(PermissionState.Unrestricted);
-        //    return ps;
-        //}
-
         private PermissionSet CreatePermissionSetForMode(int mode)
         {
-            var ps = new PermissionSet(PermissionState.None);
-
-            ps.AddPermission(new SecurityPermission(SecurityPermissionFlag.Execution));
-
-            string path = textBoxAssemblyPath.Text;
-            string folder = Path.GetDirectoryName(path);
-
-            ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read, path));
-
-            switch (mode)
-            {
-                case 0:
-                    break;
-
-                case 1:
-                    ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read, folder));
-                    break;
-
-                case 2:
-                    ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read | FileIOPermissionAccess.Write, folder));
-                    break;
-            }
-
+            var ps = new PermissionSet(PermissionState.Unrestricted);
             return ps;
         }
+
+        //private PermissionSet CreatePermissionSetForMode(int mode)
+        //{
+        //    var ps = new PermissionSet(PermissionState.None);
+
+        //    ps.AddPermission(new SecurityPermission(SecurityPermissionFlag.Execution));
+
+        //    string path = textBoxAssemblyPath.Text;
+        //    string folder = Path.GetDirectoryName(path);
+
+        //    ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read, path));
+
+        //    switch (mode)
+        //    {
+        //        case 0:
+        //            break;
+
+        //        case 1:
+        //            ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read, folder));
+        //            break;
+
+        //        case 2:
+        //            ps.AddPermission(new FileIOPermission(FileIOPermissionAccess.Read | FileIOPermissionAccess.Write, folder));
+        //            break;
+        //    }
+
+        //    return ps;
+        //}
 
         public class SandboxRunner
         {

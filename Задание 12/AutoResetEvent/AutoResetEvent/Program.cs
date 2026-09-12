@@ -18,6 +18,7 @@ namespace Задание_11_1
 
             Console.WriteLine("Рабочий поток подал сигнал.");
             autoEvent.Set();
+            autoEvent.Set();
         }
 
         static void Waiting()
